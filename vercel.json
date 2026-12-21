@@ -1,0 +1,8 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "functions": {
+    "pages/api/roast.js": {"maxDuration": 60},
+    "pages/api/upload.js": {"maxDuration": 60}
+  }
+}
